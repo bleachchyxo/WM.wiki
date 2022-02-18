@@ -150,7 +150,7 @@ Most linux distros use `sudo` as their root manager, sudo has been proven insecu
 
     # apt install sudo
 
-In my case I'll be installing `doas`. The instructions are in the main github page https://github.com/slicer69/doas, but Im going to explain it anyways.
+In my case I'll be installing `doas`. The instructions are in the [main github page]( https://github.com/slicer69/doas), but Im going to explain it anyways.
 
 
 First we need to install some extra packages
