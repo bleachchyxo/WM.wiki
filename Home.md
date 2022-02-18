@@ -98,7 +98,7 @@ On your `/home/user` shouln't be any directoy yet, maybe just a couple of hidden
 Now you `cd` on this new directoy, here we will store all our config files from most of our programs. 
 
 
-The instructions to install suckless are written in the main dwm website: https://git.suckless.org/dwm/file/README.html or in the dwm file once you downloaded but maybe not that clear.
+The instructions to install suckless are written in the main [dwm website](https://git.suckless.org/dwm/file/README.html) or in the dwm file once you downloaded but maybe not that clear.
 
 So the first thing we are going to do it's cloning this three repos:
 
